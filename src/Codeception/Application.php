@@ -94,10 +94,6 @@ class Application extends BaseApplication
             $input = $this->getCoreArguments();
         }
 
-        if (!ini_get('register_argc_argv')) {
-            throw new ConfigurationException('register_argc_argv must be set to On for running Codeception');
-        }
-
         return parent::run($input, $output);
     }
 
